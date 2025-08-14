@@ -52,5 +52,7 @@
 18. Count employees with and without managers.
 
 19. Find number of employees hired in each month.
+
 20.Show employee count grouped by first letter of their last name.
+
 <img width="1315" height="641" alt="image" src="https://github.com/user-attachments/assets/e296b9a1-8a2a-4814-89a9-583804a0b0aa" />
